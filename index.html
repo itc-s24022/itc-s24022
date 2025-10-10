@@ -1,118 +1,176 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>比嘉結愛 | ポートフォリオ</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <header class="container">
-        <nav>
-            <a href="#" class="logo">Yua Higa</a>
-            <ul>
-                <li><a href="#about">私について</a></li>
-                <li><a href="#projects">制作実績</a></li>
-                <li><a href="#skills">スキル</a></li>
-                <li><a href="#contact">お問い合わせ</a></li>
-            </ul>
-        </nav>
+      <nav>
+        <a href="#" class="logo">Yua Higa</a>
+        <ul>
+          <li><a href="#about">私について</a></li>
+          <li><a href="#projects">制作実績</a></li>
+          <li><a href="#skills">スキル</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main>
-        <section id="hero">
-            <div class="container hero-content">
-                <h1>こんにちは、<span class="accent">比嘉結愛</span>です</h1>
-                <p>美しく、機能的なウェブ体験を創造することに情熱を注ぐ、ウェブ開発者。</p>
-                <a href="https://github.com/itc-s24022" class="btn-primary">制作物を見る</a>
-            </div>
-        </section>
+      <section id="hero">
+        <div class="container hero-content">
+          <h1>こんにちは、<span class="accent">比嘉結愛</span>です</h1>
+          <p>
+            美しく、機能的なウェブ体験を創造することに情熱を注ぐ、ウェブ開発者。
+          </p>
+          <a href="https://github.com/itc-s24022" class="btn-primary"
+            >制作物を見る</a
+          >
+        </div>
+      </section>
 
-        <section id="about" class="container section">
-            <h2 class="section-title">私について</h2>
-            <div class="about-content">
-                <img src="images/profile.png" alt="プロフィール写真のプレースホルダー" class="profile-img">
-                <div>
-                    <p>私は比嘉結愛、ITカレッジ沖縄で学ぶ学生です。ウェブ開発に情熱を持ち、ユーザーフレンドリーで視覚的に魅力的なウェブサイトやアプリケーションを作成することに専念しています。HTML、CSS、JavaScriptなどのフロントエンド技術に精通しており、ReactやNode.jsなどのモダンなフレームワークも扱えます。</p>
-                    <p>私の目標は、技術と創造性を組み合わせて、ユーザーにとって価値のあるデジタル体験を提供することです。新しい技術を学び続け、常にスキルを向上させることに努めています。</p>
-                </div>
-            </div>
-        </section>
+      <section id="about" class="container section">
+        <h2 class="section-title">私について</h2>
+        <div class="about-content">
+          <img
+            src="/images/profile.png"
+            alt="プロフィール写真のプレースホルダー"
+            class="profile-img"
+          />
+          <div>
+            <p>
+              私は比嘉結愛、ITカレッジ沖縄で学ぶ学生です。ウェブ開発に情熱を持ち、ユーザーフレンドリーで視覚的に魅力的なウェブサイトやアプリケーションを作成することに専念しています。HTML、CSS、JavaScriptなどのフロントエンド技術に精通しており、ReactやNode.jsなどのモダンなフレームワークも扱えます。
+            </p>
+            <p>
+              私の目標は、技術と創造性を組み合わせて、ユーザーにとって価値のあるデジタル体験を提供することです。新しい技術を学び続け、常にスキルを向上させることに努めています。
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <section id="projects" class="container section">
-            <h2 class="section-title">制作実績</h2>
-            <div class="projects-grid">
-                <!-- プロジェクト 1 -->
-                <div class="project-card">
-                    <img src="images/Convia.png" alt="プロジェクト 1">
-                    <h3>チャットアプリ</h3>
-                    <p>Discordライクなチャットアプリケーションです。Firebaseを使用したリアルタイムチャット、ボイスチャンネル、サーバー管理機能を提供します。
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/itc-s24022/chatapp" target="_blank"><i class="fab fa-github"></i> コード</a>
-                        <a href="https://chatapp-bice-eight.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i> デモ</a>
-                    </div>
-                </div>
-                <!-- プロジェクト 2 -->
-                <div class="project-card">
-                    <img src="images/Weather.png" alt="プロジェクト 2">
-                    <h3>天気予報アプリ</h3>
-                    <p>現在地の天気を表示するアプリケーション。OpenWeatherMap APIを使用して天気情報を取得し、現在地の天気を表示します。</p>
-                    <div class="project-links">
-                        <a href="https://github.com/itc-s24022/WebKadai" target="_blank"><i class="fab fa-github"></i> コード</a>
-                        <a href="https://web-kadai-oypq.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i> デモ</a>
-                    </div>
-                </div>
-                <!-- プロジェクト 3 -->
-                <div class="project-card">
-                    <img src="images/ere.png" alt="プロジェクト 3">
-                    <h3>エレベーターシミュレーター</h3>
-                    <p>エレベーターのシミュレーションアプリ。エレベーターの動きをシミュレートし、ユーザーがエレベーターを操作することが可能になります。</p>
-                    <div class="project-links">
-                        <a href="https://github.com/itc-s24022/next-lesson05" target="_blank"><i class="fab fa-github"></i> コード</a>
-                        <a href="https://next-lesson05.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i> デモ</a>
-                    </div>
-                </div>
+      <section id="projects" class="container section">
+        <h2 class="section-title">制作実績</h2>
+        <div class="projects-grid">
+          <!-- プロジェクト 1 -->
+          <div class="project-card">
+            <img src="/images/Convia.png" alt="プロジェクト 1" />
+            <h3>チャットアプリ</h3>
+            <p>
+              Discordライクなチャットアプリケーションです。Firebaseを使用したリアルタイムチャット、ボイスチャンネル、サーバー管理機能を提供します。
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/itc-s24022/chatapp" target="_blank"
+                ><i class="fab fa-github"></i> コード</a
+              >
+              <a href="https://chatapp-bice-eight.vercel.app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i> デモ</a
+              >
             </div>
-        </section>
-
-        <section id="skills" class="container section">
-            <h2 class="section-title">スキル・技術</h2>
-            <div class="skills-list">
-                <span class="skill-tag">HTML5</span>
-                <span class="skill-tag">CSS3</span>
-                <span class="skill-tag">JavaScript (ES6+)</span>
-                <span class="skill-tag">React</span>
-                <span class="skill-tag">Node.js</span>
-                <span class="skill-tag">Git & GitHub</span>
-                <span class="skill-tag">レスポンシブデザイン</span>
-                <span class="skill-tag">Figma</span>
+          </div>
+          <!-- プロジェクト 2 -->
+          <div class="project-card">
+            <img src="/images/Weather.png" alt="プロジェクト 2" />
+            <h3>天気予報アプリ</h3>
+            <p>
+              現在地の天気を表示するアプリケーション。OpenWeatherMap
+              APIを使用して天気情報を取得し、現在地の天気を表示します。
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/itc-s24022/WebKadai" target="_blank"
+                ><i class="fab fa-github"></i> コード</a
+              >
+              <a href="https://web-kadai-oypq.vercel.app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i> デモ</a
+              >
             </div>
-        </section>
+          </div>
+          <!-- プロジェクト 3 -->
+          <div class="project-card">
+            <img src="/images/ere.png" alt="プロジェクト 3" />
+            <h3>エレベーターシミュレーター</h3>
+            <p>
+              エレベーターのシミュレーションアプリ。エレベーターの動きをシミュレートし、ユーザーがエレベーターを操作することが可能になります。
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/itc-s24022/next-lesson05"
+                target="_blank"
+                ><i class="fab fa-github"></i> コード</a
+              >
+              <a href="https://next-lesson05.vercel.app/" target="_blank"
+                ><i class="fas fa-external-link-alt"></i> デモ</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <section id="contact" class="container section">
-            <h2 class="section-title">お問い合わせ</h2>
-            <p>現在、新しい機会を探しています。プロジェクトのアイデアがある場合や、ただチャットしたい場合でも、お気軽にメールしてください！</p>
-            <a href="mailto:s24022@std.it-college.ac.jp" class="btn-primary">メールを送る</a>
-        </section>
+      <section id="skills" class="container section">
+        <h2 class="section-title">スキル・技術</h2>
+        <div class="skills-list">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript (ES6+)</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Git & GitHub</span>
+          <span class="skill-tag">レスポンシブデザイン</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </section>
+
+      <section id="contact" class="container section">
+        <h2 class="section-title">お問い合わせ</h2>
+        <p>
+          現在、新しい機会を探しています。プロジェクトのアイデアがある場合や、ただチャットしたい場合でも、お気軽にメールしてください！
+        </p>
+        <a href="mailto:s24022@std.it-college.ac.jp" class="btn-primary"
+          >メールを送る</a
+        >
+      </section>
     </main>
 
     <footer class="container">
-        <p>&copy; 2025 比嘉結愛. All Rights Reserved.</p>
-        <div class="social-links">
-            <a href="https://github.com/itc-s24022" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-        </div>
+      <p>&copy; 2025 比嘉結愛. All Rights Reserved.</p>
+      <div class="social-links">
+        <a
+          href="https://github.com/itc-s24022"
+          target="_blank"
+          aria-label="GitHub"
+          ><i class="fab fa-github"></i
+        ></a>
+        <a
+          href="https://linkedin.com/in/yourprofile"
+          target="_blank"
+          aria-label="LinkedIn"
+          ><i class="fab fa-linkedin"></i
+        ></a>
+        <a
+          href="https://twitter.com/yourusername"
+          target="_blank"
+          aria-label="Twitter"
+          ><i class="fab fa-twitter"></i
+        ></a>
+      </div>
     </footer>
 
-    <button id="scroll-to-top" class="scroll-to-top" aria-label="トップに戻る"><i class="fas fa-arrow-up"></i></button>
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="トップに戻る">
+      <i class="fas fa-arrow-up"></i>
+    </button>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
