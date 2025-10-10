@@ -1,16 +1,19 @@
-## Hi there 👋
+# 🌟 s24022 のプロフィール
 
-<!--
-**itc-s24022/itc-s24022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+こんにちは！s24022 です。  
+このリポジトリは私のプロフィールページをまとめています。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 ウェブ版
+ブラウザで下記URLを開くと、Webページとして表示されます:
+
+[プロフィールページを開く](https://itc-s24022.github.io/itc-s24022/)
+
+---
+
+## 📂 ファイル構成
+- `index.html` : メインページ
+- `style.css` : デザイン
+- `script.js` : 動作（JavaScript）
+- `images/` : 使用している画像
